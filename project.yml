@@ -1,0 +1,28 @@
+name: SymbolicApplication
+options:
+  bundleIdPrefix: com.huntapark
+  deploymentTarget:
+    macOS: "14.0"
+  xcodeVersion: "16.0"
+  generateEmptyDirectories: true
+
+settings:
+  base:
+    SWIFT_VERSION: "5.9"
+    MACOSX_DEPLOYMENT_TARGET: "14.0"
+
+targets:
+  SymbolicApplication:
+    type: application
+    platform: macOS
+    sources:
+      - path: SymbolicApplication
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.huntapark.SymbolicApplication
+        PRODUCT_NAME: SymbolicApplication
+        CODE_SIGN_ENTITLEMENTS: SymbolicApplication/Resources/SymbolicApplication.entitlements
+        INFOPLIST_FILE: SymbolicApplication/Resources/Info.plist
+        CODE_SIGN_IDENTITY: "-"
+        CODE_SIGN_STYLE: Manual
+        ENABLE_APP_SANDBOX: NO

@@ -1,0 +1,12 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(/opt/homebrew/bin/ipsw --help)",
+      "Bash(/opt/homebrew/bin/ipsw download:*)",
+      "Bash(/opt/homebrew/bin/ipsw device-list:*)",
+      "Bash(xcode-select -p)",
+      "Bash(xcodegen generate:*)",
+      "Bash(xcodebuild -project SymbolicApplication.xcodeproj -scheme SymbolicApplication -configuration Debug build)"
+    ]
+  }
+}
